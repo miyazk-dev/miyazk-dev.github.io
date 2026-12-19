@@ -34,3 +34,24 @@ footer{margin-top:clamp(1.5rem,4vw,2.8rem);border-top:1px solid var(--line)}.foo
 @media(prefers-reduced-motion:no-preference){body.site-reveal main{animation:site-page-rise 280ms cubic-bezier(.22,.75,.28,1) both}}
 @media(prefers-reduced-motion:reduce){.site-opening{display:none}}
 @keyframes site-page-rise{0%{transform:translateY(.52rem)}100%{transform:translateY(0)}}
+
+.product-single{grid-template-columns:1fr}
+.foot .foot-links,.policy-jump,.desk-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+.foot .foot-links{margin-inline-start:auto}
+.foot-links a,.policy-jump a,.desk-links a{min-height:44px;display:inline-flex;align-items:center}
+.foot-links a{font-size:.86rem}
+.studio-desk{border-top:2px solid var(--line);padding-top:1rem}
+.desk-links{margin-top:.65rem;gap:.45rem}
+.desk-links a{background:#fff8ea;color:#233e55;border:1px solid #9eaaaf;border-radius:.6rem;padding:.32rem .65rem}
+.desk-links a span{color:#5c452d;font-weight:700;font-variant-numeric:tabular-nums;margin-inline-end:.5rem}
+.policy-jump{border-block:1px solid var(--line);padding:.25rem 0}
+.policy-copy{max-width:48rem}
+.policy-copy section{padding:1rem 0;border-bottom:1px solid var(--line);scroll-margin:1rem}
+.policy-copy section h2{margin-bottom:.3rem}
+.policy-copy section p{line-height:1.8}
+.policy .masthead .kicker{margin-bottom:.35rem}
+.site-opening::before,.site-opening::after{transition-duration:410ms}
+.site-opening-panel{border-radius:.65rem;box-shadow:0 .25rem 0 #d0bea4}
+.site-opening-bar{transition-duration:480ms}
+.site-opening[data-stage="100"] .site-opening-bar{transition-duration:175ms}
+@media(max-width:420px){.foot .foot-links{flex-basis:100%;margin-inline-start:0}}

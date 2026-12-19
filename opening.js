@@ -9,7 +9,7 @@
   layer.className = 'site-opening';
   layer.dataset.stage = '0';
   layer.setAttribute('aria-hidden', 'true');
-  layer.innerHTML = '<div class="site-opening-panel"><div class="site-opening-data"><span>ページを準備</span><span class="site-opening-number">0%</span></div><div class="site-opening-track"><div class="site-opening-bar"></div></div></div>';
+  layer.innerHTML = '<div class="site-opening-panel"><div class="site-opening-data"><span>MIYAZK DEV</span><span class="site-opening-number">0%</span></div><div class="site-opening-track"><div class="site-opening-bar"></div></div></div>';
   document.body.append(layer);
 
   const number = layer.querySelector('.site-opening-number');
@@ -18,13 +18,16 @@
   let pageReady = document.readyState === 'complete';
   let opening = false;
   let removalTimer = 0;
-  const maxTimer = setTimeout(remove, 720);
+  const began = performance.now();
+  let finishTimer;
+  const maxTimer = setTimeout(remove, 2200);
 
   function remove() {
     if (!active) return;
     active = false;
     clearTimeout(maxTimer);
     clearTimeout(removalTimer);
+    clearTimeout(finishTimer);
     layer.remove();
     document.body.classList.remove('site-reveal');
     window.removeEventListener('load', loaded);
@@ -50,13 +53,21 @@
   function finishIfReady() {
     if (!active || opening || !paintReady || !pageReady) return;
     opening = true;
+    finishTimer = setTimeout(showReady, Math.max(0, 980 - (performance.now() - began)));
+  }
+
+  function showReady() {
+    if (!active) return;
     stage(100);
     // Paint the real load milestone before opening the panels.
     requestAnimationFrame(() => requestAnimationFrame(() => {
       if (!active) return;
-      layer.classList.add('is-open');
-      document.body.classList.add('site-reveal');
-      removalTimer = setTimeout(remove, 290);
+      removalTimer = setTimeout(() => {
+        if (!active) return;
+        layer.classList.add('is-open');
+        document.body.classList.add('site-reveal');
+        removalTimer = setTimeout(remove, 420);
+      }, 200);
     }));
   }
 
