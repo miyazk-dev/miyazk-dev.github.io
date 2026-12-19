@@ -1,5 +1,6 @@
 (() => {
   const group = document.querySelector('.filters');
+  if (!group) return;
   const buttons = [...group.querySelectorAll('[data-filter]')];
   const cards = [...document.querySelectorAll('.catalog [data-category]')];
   const status = document.getElementById('filter-status');

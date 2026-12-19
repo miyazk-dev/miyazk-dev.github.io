@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f3e9">
+<meta name="description" content="Miyazk Dev公開アプリの対応端末、起動・ダウンロード、使い方。">
+<title>公開アプリ一覧｜Miyazk Dev</title>
+<link rel="icon" href="./icon.svg?v=studio3" type="image/svg+xml"><link rel="stylesheet" href="./style.css?v=studio3"><script src="./app.js?v=studio3" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="wrap top-inner">
+<a class="wordmark" href="./" aria-label="Miyazk Dev ホーム"><img src="./icon.svg?v=studio3" width="34" height="34" alt=""><strong>Miyazk Dev</strong></a>
+<nav aria-label="主要メニュー"><a href="./apps.html" aria-current="page">アプリを探す</a><a href="./releases.html">更新履歴</a><a href="./#support">サポート</a></nav>
+</div></header>
+<main class="wrap" id="main">
+<header class="masthead"><h1>公開アプリ一覧</h1><p>用途と対応端末を見て、自分に合うアプリを選べます。</p></header>
+<div class="filters" role="group" aria-label="アプリのカテゴリを絞り込む" hidden>
+<button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="weather" aria-pressed="false">天気</button><button type="button" data-filter="planning" aria-pressed="false">予定・学習</button>
+</div>
+<div id="filter-status" class="sr-only" role="status"></div>
+<div class="catalog">
+<article class="directory-row" id="weatherflow" data-category="weather">
+<div class="directory-info"><p class="kicker">天気・観測</p><h2>WeatherFlow Japan</h2><p>現在地の天気、雨雲レーダー、気象庁の予報・観測を確認できます。</p><p class="compat"><strong>対応：</strong>Android 8.0以上。Web版はブラウザーで利用でき、APKは不要です。</p></div>
+<div class="dir-actions"><a class="button button-dark" href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/weather.html#web-tools">Webで天気を見る <span aria-hidden="true">↗</span></a><a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/#download">Android版を入手 <span aria-hidden="true">↗</span></a><a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/guide.html">使い方 <span aria-hidden="true">↗</span></a><a href="./releases.html#weatherflow">更新履歴</a></div>
+</article>
+<article class="directory-row" id="daytone" data-category="planning">
+<div class="directory-info"><p class="kicker">予定・学習</p><h2>DAYTONE</h2><p>予定、課題、学習時間をまとめるダッシュボード。既存のDAYTONEキットを改修しています。</p><p class="compat"><strong>対応：</strong>ブラウザーで利用。iPadのホーム画面からも使えます。</p></div>
+<div class="dir-actions"><a class="button button-dark" href="https://miyazk-dev.github.io/DAYTONE/">DAYTONEを開く <span aria-hidden="true">↗</span></a><a href="https://miyazk-dev.github.io/DAYTONE/?setup=ipad">iPadの初期設定 <span aria-hidden="true">↗</span></a><a href="./releases.html#daytone">更新履歴</a></div>
+</article>
+<article class="directory-row" id="school-calendar" data-category="planning">
+<div class="directory-info"><p class="kicker">カレンダー・非公式</p><h2>School Calendar</h2><p>学校行事をカレンダーで確認するWebツールです。日程は学校の案内を優先してください。</p><p class="compat"><strong>対応：</strong>ブラウザーで利用。インストール不要。</p></div>
+<div class="dir-actions"><a class="button button-dark" href="https://miyazk-dev.github.io/school-calendar/">カレンダーを開く <span aria-hidden="true">↗</span></a><a href="./releases.html#school-calendar">公開情報</a></div>
+</article>
+</div>
+</main>
+<footer><div class="wrap foot"><strong>Miyazk Dev</strong><span>個人開発スタジオ</span><a href="#main">ページ上部へ ↑</a></div></footer>
+</body>
+</html>

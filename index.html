@@ -3,83 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f6f7f3">
-  <meta name="description" content="Miyazk Devは、天気や予定を見やすくするアプリを作る個人開発スタジオです。公開中のアプリ、開発方針、サポートはこちら。">
-  <title>Miyazk Dev｜公開アプリ</title>
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=studio2">
-  <script src="./app.js" defer></script>
+  <meta name="theme-color" content="#f7f3e9">
+  <meta name="description" content="Miyazk Devのアプリ案内。天気と雨雲、予定と学習、学校行事カレンダー。">
+  <title>Miyazk Dev｜アプリ案内</title>
+  <link rel="icon" href="./icon.svg?v=studio3" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css?v=studio3">
 </head>
 <body>
-  <a class="skip" href="#main">本文へ移動</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="wordmark" href="./" aria-label="Miyazk Dev ホーム"><img src="./icon.svg" width="36" height="36" alt=""><strong>Miyazk Dev</strong></a>
-      <nav aria-label="主要メニュー"><a href="#products">アプリ</a><a href="./releases.html">更新履歴</a><a href="#studio">スタジオ</a><a href="#support">サポート</a></nav>
-    </div>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="wrap top-inner">
+  <a class="wordmark" href="./" aria-label="Miyazk Dev ホーム" aria-current="page"><img src="./icon.svg?v=studio3" width="34" height="34" alt=""><strong>Miyazk Dev</strong></a>
+  <nav aria-label="主要メニュー"><a href="./apps.html">アプリを探す</a><a href="./releases.html">更新履歴</a><a href="#support">サポート</a></nav>
+</div></header>
+<main class="wrap" id="main">
+  <header class="masthead">
+    <h1>天気、予定、学校行事。</h1>
+    <p>Androidとブラウザーで使える、Miyazk Devのアプリ案内。</p>
   </header>
-  <main id="main">
-    <header class="wrap introduction">
-      <h1>天気と予定のアプリ</h1>
-      <p>Miyazk Devは、Androidとブラウザー向けのアプリを作る個人開発スタジオです。</p>
-    </header>
-    <section class="wrap section" id="products" aria-labelledby="products-title">
-      <header class="section-head">
-        <h2 id="products-title">公開アプリ</h2>
-        <p><a href="./releases.html">更新履歴を見る</a></p>
-      </header>
-      <div class="filters" role="group" aria-label="アプリのカテゴリを絞り込む" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">すべて</button>
-        <button type="button" data-filter="weather" aria-pressed="false">天気</button>
-        <button type="button" data-filter="planning" aria-pressed="false">予定・学習</button>
-      </div>
-      <div id="filter-status" class="sr-only" role="status"></div>
-      <div class="catalog">
-        <article data-category="weather" class="product">
-          <div class="cover weather-cover" aria-hidden="true"><svg viewBox="0 0 200 96" fill="none"><circle cx="112" cy="42" r="25" fill="#efbb82"/><path d="M62 70a17 17 0 0 1 16-18 25 25 0 0 1 48-3 17 17 0 1 1 12 32H78a16 16 0 0 1-16-11Z" fill="#e0eee4"/><path d="m93 84-4 7m18-7-4 7m18-7-4 7" stroke="#4f8779" stroke-width="3" stroke-linecap="round"/></svg></div>
-          <div class="product-body">
-            <p class="tag">Android 8.0以上・ブラウザー</p>
-            <h3>WeatherFlow Japan</h3>
-            <p>現在地の予報と雨雲レーダーを見る。</p>
-            <a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/">天気を見る <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article data-category="planning" class="product">
-          <div class="cover daytone-cover" aria-hidden="true"><svg viewBox="0 0 200 96" fill="none"><rect x="53" y="16" width="94" height="66" rx="10" fill="#fff8e9" stroke="#8e7454"/><rect x="63" y="34" width="32" height="35" rx="4" fill="#d1e4c8"/><rect x="102" y="34" width="35" height="15" rx="4" fill="#f4d0a2"/><rect x="102" y="54" width="35" height="15" rx="4" fill="#e4dcc4"/><path d="M63 25h22" stroke="#745a3f" stroke-width="2" stroke-linecap="round"/></svg></div>
-          <div class="product-body">
-            <p class="tag">ブラウザー・iPad向け</p>
-            <h3>DAYTONE</h3>
-            <p>予定、課題、学習時間をひと目で。</p>
-            <a href="https://miyazk-dev.github.io/DAYTONE/">DAYTONEを開く <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article data-category="planning" class="product">
-          <div class="cover school-cover" aria-hidden="true"><svg viewBox="0 0 200 96" fill="none"><rect x="65" y="19" width="70" height="63" rx="10" fill="#edf2f9" stroke="#64809d"/><path d="M65 41h70m-50-26v13m29-13v13" stroke="#55708a" stroke-width="2.5" stroke-linecap="round"/><path d="M82 53h6m10 0h6m10 0h6M82 66h6m10 0h6m10 0h6" stroke="#55708a" stroke-width="3" stroke-linecap="round"/><circle cx="101" cy="53" r="6" fill="#edbb8a"/></svg></div>
-          <div class="product-body">
-            <p class="tag">ブラウザー・非公式</p>
-            <h3>School Calendar</h3>
-            <p>学校行事を確認する。日程は学校の案内を優先してください。</p>
-            <a href="https://miyazk-dev.github.io/school-calendar/">カレンダーを開く <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </div>
-    </section>
-    <section class="wrap section" id="studio" aria-labelledby="studio-title">
-      <div class="studio">
-        <h2 id="studio-title">Miyazk Devについて</h2>
-        <div><p>出かける前に見る天気や毎日の予定など、何度も使う画面を、少ない操作で開けるように設計しています。DAYTONEは既存キットを改修したWebアプリです。</p></div>
-      </div>
-    </section>
-    <section class="wrap section support" id="support" aria-labelledby="support-title">
-      <header class="section-head"><h2 id="support-title">サポート</h2></header>
-      <div class="support-grid">
-        <a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/releases.html"><strong>WeatherFlowの更新情報</strong><span>正式版の案内と変更内容 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://github.com/miyazk-dev/WeatherFlow-Japan-Releases/issues"><strong>WeatherFlowの不具合報告</strong><span>GitHub Issuesの公開窓口 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://github.com/miyazk-dev"><strong>GitHub</strong><span>公開中のリポジトリ <span aria-hidden="true">↗</span></span></a>
-      </div>
-      <p class="note">公開の不具合報告に、住所・連絡先などの個人情報は書かないでください。</p>
-    </section>
-  </main>
-  <footer><div class="wrap foot"><strong>Miyazk Dev</strong><span>個人開発スタジオ</span><a href="#main">ページ上部へ ↑</a></div></footer>
+  <section class="product-section" id="products" aria-labelledby="product-title">
+    <div class="section-head"><h2 id="product-title">公開アプリ</h2><a href="./apps.html">対応端末・使い方 <span aria-hidden="true">→</span></a></div>
+    <article class="featured">
+      <div class="feature-copy"><span class="feature-label">Android 8.0以上・ブラウザー</span><h3>WeatherFlow Japan</h3><p>いまの天気と、これからの雨雲を見る。</p></div>
+      <div class="actions"><a class="button button-light" href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/weather.html#web-tools">Webで天気を見る <span aria-hidden="true">↗</span></a><a class="feature-link" href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/#download">Android版を入手 <span aria-hidden="true">↗</span></a></div>
+    </article>
+    <div class="quick-grid">
+      <article class="quick-card"><p class="kicker">予定・学習 / Web</p><h3>DAYTONE</h3><p>予定、課題、学習時間をひと目で。</p><a href="https://miyazk-dev.github.io/DAYTONE/">DAYTONEを開く <span aria-hidden="true">↗</span></a></article>
+      <article class="quick-card"><p class="kicker">学校行事 / Web・非公式</p><h3>School Calendar</h3><p>学校行事をひとつのカレンダーで。</p><a href="https://miyazk-dev.github.io/school-calendar/">カレンダーを開く <span aria-hidden="true">↗</span></a></article>
+    </div>
+  </section>
+  <section class="update-strip" aria-labelledby="latest-title"><div><h2 id="latest-title">配布のお知らせ</h2><p>WeatherFlow JapanのAndroid版は <strong>1.1.9 正式版</strong>を配布中。未署名プレビューとは別です。</p></div><a href="./releases.html#weatherflow">版の違いを見る <span aria-hidden="true">→</span></a></section>
+  <section class="lower" id="support" aria-labelledby="support-title">
+    <h2 id="support-title">サポート</h2>
+    <ul class="link-list"><li><a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/guide.html">WeatherFlowの使い方 <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/miyazk-dev/WeatherFlow-Japan-Releases/issues">WeatherFlowの不具合を報告 <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/miyazk-dev">GitHubの公開リポジトリ <span aria-hidden="true">↗</span></a></li></ul>
+    <p class="note">公開の不具合報告に、住所や連絡先は記載しないでください。</p>
+  </section>
+  <section class="lower" id="studio" aria-labelledby="studio-title"><h2 id="studio-title">Miyazk Devについて</h2><p class="note">毎日使うアプリの個人開発スタジオです。必要な情報を少ない操作で開けるように作っています。</p></section>
+</main>
+<footer><div class="wrap foot"><strong>Miyazk Dev</strong><span>個人開発スタジオ</span><a href="#main">ページ上部へ ↑</a></div></footer>
 </body>
 </html>
