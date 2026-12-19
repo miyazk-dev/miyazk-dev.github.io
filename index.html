@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="Miyazk Devは、天気や予定を見やすくするアプリを作る個人開発スタジオです。公開中のアプリ、開発方針、サポートはこちら。">
+  <title>Miyazk Dev｜毎日の、小さな道具を。</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="./" aria-label="Miyazk Dev ホーム"><img src="./icon.svg" width="36" height="36" alt=""><strong>Miyazk Dev</strong></a>
+      <nav aria-label="主要メニュー"><a href="#products">アプリ</a><a href="./releases.html">更新履歴</a><a href="#studio">スタジオ</a><a href="#support">サポート</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">MIYAZK DEV / 個人開発スタジオ</p>
+        <h1 id="hero-title">毎日の、<br>小さな道具を。</h1>
+        <p class="hero-lead">出かける前に天気を見る。今日の予定を確かめる。<br class="desktop">そんな毎日の動作を、少しだけ使いやすく。</p>
+        <a class="primary" href="#products">公開アプリを見る <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-drawing" aria-hidden="true">
+        <svg viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#bbd6ca" stroke-opacity=".22"/></pattern></defs>
+          <path fill="url(#grid)" d="M0 0h520v360H0z"/>
+          <path d="M74 301c37-38 91-90 128-89 48 1 57 38 112 25 35-8 63-38 133-110" stroke="#9ce1c2" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+          <path d="M72 272c75-13 112-96 162-91 47 5 65 45 107 26 40-18 65-65 110-69" stroke="#9ce1c2" stroke-width="1.5" opacity=".48"/>
+          <circle cx="356" cy="119" r="84" stroke="#def6e8" stroke-opacity=".5"/>
+          <circle cx="356" cy="119" r="64" stroke="#def6e8" stroke-opacity=".45"/>
+          <circle cx="356" cy="119" r="44" stroke="#def6e8" stroke-opacity=".4"/>
+          <path d="M356 119l55-53" stroke="#9ce1c2" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="356" cy="119" r="6" fill="#9ce1c2"/>
+          <circle cx="406" cy="103" r="4" fill="#e8b784"/>
+          <rect x="60" y="62" width="174" height="117" rx="16" fill="#f4f5ea"/>
+          <path d="M78 87h91" stroke="#738f87" stroke-width="2" stroke-linecap="round"/>
+          <rect x="78" y="106" width="54" height="50" rx="7" fill="#c5e1d4"/>
+          <rect x="144" y="106" width="70" height="20" rx="6" fill="#dce9df"/>
+          <rect x="144" y="136" width="70" height="20" rx="6" fill="#eecdaa"/>
+          <rect x="254" y="231" width="172" height="92" rx="16" fill="#173d39" stroke="#8cb8a6"/>
+          <path d="m273 292 21-12 23 6 26-21 23 9 38-22" stroke="#a8e4c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="405" cy="252" r="4" fill="#efbd8e"/>
+          <path d="M273 251h45m-45 52h127" stroke="#bcd8cc" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>01 / TOOLS FOR EVERYDAY</span>
+      </div>
+    </section>
+    <section class="wrap section" id="products" aria-labelledby="products-title">
+      <header class="section-head">
+        <div><p class="eyebrow">01 / PRODUCTS</p><h2 id="products-title">公開アプリ</h2></div>
+        <p><a href="./releases.html">アプリ別の更新履歴を見る →</a></p>
+      </header>
+      <div class="filters" role="group" aria-label="アプリのカテゴリを絞り込む" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+        <button type="button" data-filter="weather" aria-pressed="false">天気</button>
+        <button type="button" data-filter="planning" aria-pressed="false">予定・学習</button>
+      </div>
+      <div id="filter-status" class="sr-only" role="status"></div>
+      <div class="catalog">
+        <article data-category="weather" class="product">
+          <div class="cover weather-cover" aria-hidden="true"><span>01</span><svg viewBox="0 0 200 96" fill="none"><circle cx="112" cy="42" r="25" fill="#efbb82"/><path d="M62 70a17 17 0 0 1 16-18 25 25 0 0 1 48-3 17 17 0 1 1 12 32H78a16 16 0 0 1-16-11Z" fill="#e0eee4"/><path d="m93 84-4 7m18-7-4 7m18-7-4 7" stroke="#4f8779" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <div class="product-body">
+            <p class="tag">天気 · Android / Web</p>
+            <h3>WeatherFlow Japan</h3>
+            <p>今日の予報、雨雲レーダー、気象観測をひとつに。</p>
+            <a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/">公式サイトを開く <span aria-hidden="true">↗</span></a><a class="revision-link" href="./releases.html#weatherflow">更新履歴</a>
+          </div>
+        </article>
+        <article data-category="planning" class="product">
+          <div class="cover daytone-cover" aria-hidden="true"><span>02</span><svg viewBox="0 0 200 96" fill="none"><rect x="53" y="16" width="94" height="66" rx="10" fill="#fff8e9" stroke="#8e7454"/><rect x="63" y="34" width="32" height="35" rx="4" fill="#d1e4c8"/><rect x="102" y="34" width="35" height="15" rx="4" fill="#f4d0a2"/><rect x="102" y="54" width="35" height="15" rx="4" fill="#e4dcc4"/><path d="M63 25h22" stroke="#745a3f" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="product-body">
+            <p class="tag">予定・学習 · Web</p>
+            <h3>DAYTONE</h3>
+            <p>既存キットを改修した、予定やタスクのダッシュボード。</p>
+            <a href="https://miyazk-dev.github.io/DAYTONE/">DAYTONEを開く <span aria-hidden="true">↗</span></a><a class="revision-link" href="./releases.html#daytone">更新履歴</a>
+          </div>
+        </article>
+        <article data-category="planning" class="product">
+          <div class="cover school-cover" aria-hidden="true"><span>03</span><svg viewBox="0 0 200 96" fill="none"><rect x="65" y="19" width="70" height="63" rx="10" fill="#edf2f9" stroke="#64809d"/><path d="M65 41h70m-50-26v13m29-13v13" stroke="#55708a" stroke-width="2.5" stroke-linecap="round"/><path d="M82 53h6m10 0h6m10 0h6M82 66h6m10 0h6m10 0h6" stroke="#55708a" stroke-width="3" stroke-linecap="round"/><circle cx="101" cy="53" r="6" fill="#edbb8a"/></svg></div>
+          <div class="product-body">
+            <p class="tag">カレンダー · Web</p>
+            <h3>School Calendar</h3>
+            <p>学校行事を見られる非公式カレンダー。日程は学校の案内を優先してください。</p>
+            <a href="https://miyazk-dev.github.io/school-calendar/">カレンダーを開く <span aria-hidden="true">↗</span></a><a class="revision-link" href="./releases.html#school-calendar">更新履歴</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="studio" aria-labelledby="studio-title">
+      <div class="studio">
+        <div><p class="eyebrow">02 / STUDIO</p><h2 id="studio-title">Miyazk Devについて</h2></div>
+        <div><p>Miyazk Devは、天気や予定など、日常で繰り返し使う道具を作る個人開発スタジオです。必要な情報に迷わずたどり着けることを大切にしています。</p></div>
+      </div>
+    </section>
+    <section class="wrap section support" id="support" aria-labelledby="support-title">
+      <header class="section-head"><div><p class="eyebrow">03 / SUPPORT</p><h2 id="support-title">サポート・開発情報</h2></div></header>
+      <div class="support-grid">
+        <a href="https://miyazk-dev.github.io/WeatherFlow-Japan-Releases/releases.html"><strong>WeatherFlowの更新情報</strong><span>正式版の案内と変更内容 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://github.com/miyazk-dev/WeatherFlow-Japan-Releases/issues"><strong>WeatherFlowの不具合報告</strong><span>GitHub Issuesの公開窓口 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://github.com/miyazk-dev"><strong>GitHub</strong><span>公開中のリポジトリ <span aria-hidden="true">↗</span></span></a>
+      </div>
+      <p class="note">公開の不具合報告に、住所・連絡先などの個人情報は書かないでください。</p>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><strong>Miyazk Dev</strong><span>個人開発スタジオ</span><a href="#main">ページ上部へ ↑</a></div></footer>
+</body>
+</html>
