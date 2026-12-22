@@ -90,3 +90,32 @@ html:has(link[rel="canonical"][href$="/apps/daytone/"]) .pagehead .primary{backg
 html:has(link[rel="canonical"][href$="/apps/weatherflow/"]) .pagehead .primary{background:#245f7d;color:#fff;border-color:#245f7d}
 html:has(link[rel="canonical"][href*="/legal/"]) .pagehead{background:#f1f5ee;border-color:#c9d7c3}
 @media(max-width:520px){.pagehead h1::before{margin-inline-end:.3em}.pagehead h1{overflow-wrap:break-word}}
+
+/* KnotLayer: name, goals, and a short, skippable opening. */
+.brand{gap:.6rem}
+.brand-jp{display:block;line-height:1.15;font-size:.64rem;letter-spacing:.04em;font-weight:500;color:#395a69}
+.kl-opening[hidden]{display:none!important}
+.kl-opening{position:fixed;inset:0;z-index:9999;background:#f3f8f6;color:#193f50;display:grid;align-content:center;justify-items:center;gap:.5rem;text-align:center;padding:1.2rem;animation:kl-opening-in .28s ease-out both}
+.kl-opening img{width:72px;height:72px;animation:kl-symbol .72s cubic-bezier(.2,.7,.2,1) both}
+.kl-opening strong{font-size:clamp(1.8rem,7vw,2.6rem);letter-spacing:-.025em}
+.kl-opening span{font-size:1rem;color:#325767}
+.kl-opening button{margin-top:.7rem;color:#193f50;background:#fff;border:1px solid #91b0a8;border-radius:50px;font:inherit;padding:.6rem 1rem;min-height:44px;cursor:pointer}
+@keyframes kl-opening-in{from{opacity:0}to{opacity:1}}
+@keyframes kl-symbol{from{transform:scale(.82) rotate(-12deg);opacity:.35}to{transform:scale(1) rotate(0);opacity:1}}
+.kl-story{max-width:68rem;margin:auto;padding:1rem}
+.kl-story .pagehead{background:linear-gradient(140deg,#e9f3ef,#f7f9fc);border:1px solid #c8dcd4;border-radius:24px;padding:clamp(1.2rem,4vw,2.5rem)}
+.kl-story .pagehead h1{font-size:clamp(1.65rem,6vw,3.2rem);line-height:1.3}
+.kl-story .kl-section{margin:1rem 0;border:1px solid #d1e1df;border-radius:20px;background:#fff;padding:clamp(1rem,4vw,2rem)}
+.kl-story h2{color:#294f56;margin:0 0 .7rem;font-size:clamp(1.25rem,4vw,1.7rem)}
+.kl-story p{color:#365866;line-height:1.75}
+.kl-equation{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.65rem;align-items:center;margin:1rem 0}
+.kl-equation>div,.kl-flow li{min-width:0;padding:1rem;border:1px solid #bed7cd;background:#edf6f2;border-radius:16px;color:#243f4b;overflow-wrap:break-word}
+.kl-equation>div strong,.kl-flow li strong{display:block;color:#244b4f;font-size:1.18rem;margin-bottom:.4rem}
+.kl-equation>i{font-style:normal;font-size:1.3rem;text-align:center;color:#385e54}
+.kl-equation>div:last-child{background:#dfeaf4;border-color:#bed0e2}
+.kl-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;list-style:none;margin:1rem 0;padding:0;counter-reset:step}
+.kl-flow li{position:relative;counter-increment:step}
+.kl-flow li::before{content:"0" counter(step);color:#466b61;font-weight:750;display:block;margin-bottom:.5rem}
+.kl-flow li:not(:last-child)::after{content:"→";position:absolute;right:-.85rem;top:40%;color:#326452;font-weight:bold}
+@media(max-width:680px){.kl-equation,.kl-flow{grid-template-columns:1fr}.kl-equation>i{font-size:1rem}.kl-flow li:not(:last-child)::after{content:"↓";bottom:-1.1rem;top:auto;right:50%}}
+@media(prefers-reduced-motion:reduce){.kl-opening{display:none!important}.kl-opening *{animation:none!important}}
