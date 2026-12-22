@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef1eb">
+<meta name="color-scheme" content="light">
+<meta name="description" content="予定と学習を自分のペースで整える、端末内で使える学習ダッシュボード。">
+<title>学習ダッシュボード（独自版） | KnotLayer</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./styles.css?v=1">
+<script src="./app.js?v=1" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">本文へ移動</a>
+<div class="app-shell">
+<header class="topbar">
+  <div class="brand"><img src="./icon.svg" alt="" width="46" height="46"><div><p class="wordmark">学習ダッシュボード</p><p class="brand-sub">きょうを、整える。 · 独自版プレビュー</p></div></div>
+  <div class="top-tools"><span id="connection" class="connection" role="status">オンライン</span><div class="mode-control" aria-label="利用モード"><button type="button" data-mode="school" aria-pressed="true">学校</button><button type="button" data-mode="home" aria-pressed="false">自宅</button></div></div>
+</header>
+<div class="workspace">
+<nav class="nav" aria-label="メインメニュー">
+  <button data-view="today" aria-current="page"><span class="nav-icon" aria-hidden="true">◎</span><span>今日</span></button>
+  <button data-view="plan"><span class="nav-icon" aria-hidden="true">▦</span><span>予定</span></button>
+  <button data-view="focus"><span class="nav-icon" aria-hidden="true">◷</span><span>集中</span></button>
+  <button data-view="settings"><span class="nav-icon" aria-hidden="true">⚙</span><span>設定</span></button>
+</nav>
+<main id="main" tabindex="-1">
+  <section id="view-today" class="view" aria-labelledby="today-title">
+    <header class="welcome"><div><p class="eyebrow" id="day-label">きょう</p><h1 id="today-title">今日のひと区切り。</h1><p>やることを見渡して、次の一歩から。</p></div><div class="clock-card"><time id="clock" datetime="">--:--</time><p id="today-date"></p></div></header>
+    <div id="storage-banner" class="notice"><div><strong>この端末に記録を保存する</strong><p>許可すると予定や学習記録をブラウザー内に保存します。外部には送信しません。</p></div><button type="button" class="primary" id="enable-storage">保存を許可</button></div>
+    <div class="overview">
+      <article class="card stat"><span class="caption">未完了</span><strong id="stat-tasks">0<span> 件</span></strong><small>選択したモードの予定</small></article>
+      <article class="card stat"><span class="caption">今日の学習</span><strong id="stat-study">0<span> 分</span></strong><small>集中記録の合計</small></article>
+      <article class="card stat stat-accent"><span class="caption">今日の授業</span><strong id="stat-lessons">0<span> 科目</span></strong><small id="stat-mode">学校モード</small></article>
+    </div>
+    <div class="today-grid">
+      <article class="card"><div class="card-head"><div><p class="eyebrow">NEXT</p><h2>今からの予定</h2></div><button type="button" class="quiet" data-jump="plan">すべて見る →</button></div><ul class="item-list" id="today-tasks"></ul><button class="text-action" type="button" data-add="task">＋ 予定を追加</button></article>
+      <article class="card"><div class="card-head"><div><p class="eyebrow">SCHEDULE</p><h2>今日の時間割</h2></div><button type="button" class="quiet" data-jump="plan">編集する →</button></div><ul class="item-list" id="today-lessons"></ul><button class="text-action" type="button" data-add="lesson">＋ 時間割を追加</button></article>
+      <article class="card focus-call"><div><p class="eyebrow">FOCUS</p><h2>ひとつずつ、集中。</h2><p>短いタイマーから始めよう。</p></div><button type="button" class="primary" data-jump="focus">集中する →</button></article>
+    </div>
+  </section>
+  <section id="view-plan" class="view" hidden aria-labelledby="plan-title">
+    <header class="page-title"><div><p class="eyebrow">PLAN</p><h1 id="plan-title">予定と時間割</h1><p>モードごとに予定を整理しよう。</p></div><button type="button" class="primary" data-add="task">＋ 予定を追加</button></header>
+    <article class="card"><div class="card-head"><div><h2>課題・テスト・その他</h2><p class="subtext">期限の近い順</p></div><label class="sr-only" for="task-filter">表示する項目</label><select id="task-filter"><option value="open">未完了</option><option value="all">すべて</option><option value="done">完了済み</option></select></div><ul class="item-list" id="plan-tasks"></ul></article>
+    <article class="card timetable"><div class="card-head"><div><h2>週間時間割</h2><p class="subtext">曜日を選んで表示</p></div><button type="button" class="secondary" data-add="lesson">＋ 科目を追加</button></div><div class="day-chips" id="day-chips" aria-label="曜日"></div><ul class="item-list" id="plan-lessons"></ul></article>
+  </section>
+  <section id="view-focus" class="view" hidden aria-labelledby="focus-title">
+    <header class="page-title"><div><p class="eyebrow">FOCUS</p><h1 id="focus-title">集中する時間</h1><p>タイマーを使って学習時間を記録。</p></div></header>
+    <div class="focus-grid">
+      <article class="card focus-card"><h2>集中タイマー</h2><div class="timer-ring" id="timer-ring"><div><p id="timer-state">準備</p><strong id="timer-display">25:00</strong><p>残り時間</p></div></div><div class="timer-inputs"><label>教科・内容<input id="timer-subject" maxlength="80" placeholder="例：数学" value="自習"></label><label>集中時間（分）<input type="number" id="timer-minutes" min="1" max="180" value="25"></label></div><div class="timer-buttons"><button type="button" class="primary" id="timer-start">開始</button><button type="button" class="secondary" id="timer-pause" disabled>一時停止</button><button type="button" class="quiet" id="timer-reset">リセット</button></div><p class="subtext">完了したタイマーは学習履歴に自動追加されます。</p></article>
+      <article class="card"><div class="card-head"><div><h2>学習記録</h2><p id="study-total" class="subtext"></p></div><button type="button" class="secondary" data-add="study">＋ 手動記録</button></div><ul class="item-list" id="study-list"></ul></article>
+    </div>
+  </section>
+  <section id="view-settings" class="view" hidden aria-labelledby="settings-title">
+    <header class="page-title"><div><p class="eyebrow">PREFERENCES</p><h1 id="settings-title">設定とデータ</h1><p>記録はこのブラウザー内だけで管理します。</p></div></header>
+    <div class="settings-grid"><article class="card"><h2>端末内保存</h2><p id="storage-state"></p><button type="button" class="secondary" id="storage-toggle">保存を許可</button><p class="fine">この版の保存領域は旧DAYTONEとは独立しています。旧版の設定やデータにはアクセスしません。</p></article>
+    <article class="card"><h2>バックアップ</h2><p>この版の予定・時間割・学習記録をJSONとして保存できます。</p><div class="button-row"><button class="primary" type="button" id="backup">書き出す</button><button type="button" class="secondary" id="import-trigger">読み込む</button><input id="import-file" type="file" accept=".json,application/json" class="sr-only"></div><p class="fine">読み込みは現在の記録を置き換えます。他の版のファイルは読み込めません。</p></article>
+    <article class="card"><h2>アプリについて</h2><p>KnotLayerの独自実装版（動作確認用）。予定・時間割・学習記録・集中タイマーを端末内で利用できます。</p><p>Google連携・音声メモ・自動天気取得は未対応です。天気は<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener noreferrer">気象庁公式サイト</a>で確認できます。</p><p>位置情報・閲覧履歴は取得しません。</p></article><article class="card"><h2>記録のリセット</h2><p>この新版に入力した記録のみ消去します。</p><button type="button" class="danger" id="clear-data">すべての記録を消去</button></article></div>
+  </section>
+</main>
+</div>
+<footer class="footer"><span>KnotLayer — 学習ダッシュボード（プレビュー）</span><span>端末内で利用 · 位置情報の取得なし</span></footer><details class="card" style="margin:1rem auto;max-width:860px;padding:1rem"><summary>利用条件・個人情報の取り扱い</summary><p>この版は無料の動作確認用です。予定や学習記録は端末内で管理し、保存は許可した場合のみ行います。このアプリからログイン・位置情報・広告・アクセス解析用の外部通信は行いません。端末のブラウザー設定からデータを削除できます。旧版とは保存先が異なり、自動移行しません。</p><p>大切な予定はバックアップし、確認してください。動作状況により機能を変更する場合があります。法令上の利用者の権利や提供者の責任を制限するものではありません。</p><p><a href="/support.html">サポート</a> · <a href="/">KnotLayer公式サイト</a></p></details>
+</div>
+<dialog id="edit-dialog"><form id="edit-form"><div class="dialog-head"><h2 id="edit-title">追加</h2><button type="button" class="close" id="dialog-close" aria-label="閉じる">×</button></div><div id="form-fields"></div><div class="dialog-actions"><button type="button" id="dialog-cancel" class="secondary">キャンセル</button><button type="submit" class="primary">保存する</button></div></form></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
