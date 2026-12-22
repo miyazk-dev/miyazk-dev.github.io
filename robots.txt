@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miyazk-dev.github.io/sitemap.xml
