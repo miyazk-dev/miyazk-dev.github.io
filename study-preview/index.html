@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#eef1eb">
 <meta name="color-scheme" content="light">
 <meta name="description" content="予定と学習を自分のペースで整える、端末内で使える学習ダッシュボード。">
-<title>学習ダッシュボード（独自版） | KnotLayer</title>
+<title>学習ダッシュボード | KnotLayer</title>
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -17,7 +17,7 @@
 <a href="#main" class="skip">本文へ移動</a>
 <div class="app-shell">
 <header class="topbar">
-  <div class="brand"><img src="./icon.svg" alt="" width="46" height="46"><div><p class="wordmark">学習ダッシュボード</p><p class="brand-sub">きょうを、整える。 · 独自版プレビュー</p></div></div>
+  <div class="brand"><img src="./icon.svg" alt="" width="46" height="46"><div><p class="wordmark">学習管理</p><p class="brand-sub">きょうを、整える。 · プレビュー</p></div></div>
   <div class="top-tools"><span id="connection" class="connection" role="status">オンライン</span><div class="mode-control" aria-label="利用モード"><button type="button" data-mode="school" aria-pressed="true">学校</button><button type="button" data-mode="home" aria-pressed="false">自宅</button></div></div>
 </header>
 <div class="workspace">
@@ -56,9 +56,9 @@
   </section>
   <section id="view-settings" class="view" hidden aria-labelledby="settings-title">
     <header class="page-title"><div><p class="eyebrow">PREFERENCES</p><h1 id="settings-title">設定とデータ</h1><p>記録はこのブラウザー内だけで管理します。</p></div></header>
-    <div class="settings-grid"><article class="card"><h2>端末内保存</h2><p id="storage-state"></p><button type="button" class="secondary" id="storage-toggle">保存を許可</button><p class="fine">この版の保存領域は旧DAYTONEとは独立しています。旧版の設定やデータにはアクセスしません。</p></article>
+    <div class="settings-grid"><article class="card"><h2>端末内保存</h2><p id="storage-state"></p><button type="button" class="secondary" id="storage-toggle">保存を許可</button><p class="fine">設定や学習記録はこのアプリに保存されます。旧アプリのデータは自動移行されません。</p></article>
     <article class="card"><h2>バックアップ</h2><p>この版の予定・時間割・学習記録をJSONとして保存できます。</p><div class="button-row"><button class="primary" type="button" id="backup">書き出す</button><button type="button" class="secondary" id="import-trigger">読み込む</button><input id="import-file" type="file" accept=".json,application/json" class="sr-only"></div><p class="fine">読み込みは現在の記録を置き換えます。他の版のファイルは読み込めません。</p></article>
-    <article class="card"><h2>アプリについて</h2><p>KnotLayerの独自実装版（動作確認用）。予定・時間割・学習記録・集中タイマーを端末内で利用できます。</p><p>Google連携・音声メモ・自動天気取得は未対応です。天気は<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener noreferrer">気象庁公式サイト</a>で確認できます。</p><p>位置情報・閲覧履歴は取得しません。</p></article><article class="card"><h2>記録のリセット</h2><p>この新版に入力した記録のみ消去します。</p><button type="button" class="danger" id="clear-data">すべての記録を消去</button></article></div>
+    <article class="card"><h2>アプリについて</h2><p>KnotLayerの学習管理アプリ（動作確認用）。予定・時間割・学習記録・集中タイマーを端末内で利用できます。</p><p>Google連携・音声メモ・自動天気取得は未対応です。天気は<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener noreferrer">気象庁公式サイト</a>で確認できます。</p><p>位置情報・閲覧履歴は取得しません。</p></article><article class="card"><h2>記録のリセット</h2><p>この新版に入力した記録のみ消去します。</p><button type="button" class="danger" id="clear-data">すべての記録を消去</button></article></div>
   </section>
 </main>
 </div>
