@@ -1,0 +1,18 @@
+:root{--paper:#f8faf7;--ink:#18383c;--muted:#445d62;--navy:#28675d;--line:#d8e5df;--white:#fff;--warm:#ebf4ee}
+body{background:#f8faf7;color:#18383c}
+.top{background:#fff;border-color:#dce8e2}.top nav a{color:#18383c}.top nav a[aria-current=page]{background:#e8f3ed;padding-inline:.65rem;border-radius:100px;text-decoration:none}
+.masthead,.release-intro{padding:clamp(1.05rem,4vw,2rem);background:linear-gradient(115deg,#edf5ef,#fbf7ef);border:1px solid #dce8de;border-radius:22px;margin-block:1.3rem}
+.masthead h1,.release-intro h1{margin-top:.3rem;overflow-wrap:anywhere}.policy-copy{background:white!important;border:1px solid #dce8de!important;border-radius:22px;padding:clamp(16px,3.5vw,30px)!important}.policy-copy section{min-width:0;overflow-wrap:anywhere}
+.release-list article{padding:1rem;border:1px solid #dae7e0;border-radius:15px;background:white;margin:.45rem 0}.release-badge{border-radius:100px;padding:.25rem .6rem}
+button,.button,.filters button,.release-jump a,.policy-jump a{border-radius:100px}
+a{color:#245f60}footer{background:#edf4ee;border-color:#dce8de}.top nav{gap:.2rem .8rem}
+@media(max-width:600px){.top nav{gap:.15rem .45rem}.top nav a{font-size:.8rem}.top nav a[aria-current=page]{padding-inline:.35rem}.masthead,.release-intro{margin-block:.8rem}.release-list article{grid-template-columns:minmax(0,1fr)}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .release-list article{transition:box-shadow .2s ease,border-color .2s ease}.release-list article:hover{box-shadow:0 7px 20px #244c3a12;border-color:#bad5c5}
+ .policy-jump a,.release-jump a{transition:background-color .2s ease}.policy-jump a:hover,.release-jump a:hover{background:#e4f2e9}
+}
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){.release-list article,.policy-copy section{animation:md-legacy-enter linear both;animation-timeline:view();animation-range:entry 0% cover 18%}}
+}
+@keyframes md-legacy-enter{from{transform:translateY(6px);opacity:.9}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.release-list article,.policy-copy section,.policy-jump a,.release-jump a{animation:none!important;transition:none!important;opacity:1!important}}
