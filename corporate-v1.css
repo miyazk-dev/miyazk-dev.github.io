@@ -119,3 +119,10 @@ html:has(link[rel="canonical"][href*="/legal/"]) .pagehead{background:#f1f5ee;bo
 .kl-flow li:not(:last-child)::after{content:"→";position:absolute;right:-.85rem;top:40%;color:#326452;font-weight:bold}
 @media(max-width:680px){.kl-equation,.kl-flow{grid-template-columns:1fr}.kl-equation>i{font-size:1rem}.kl-flow li:not(:last-child)::after{content:"↓";bottom:-1.1rem;top:auto;right:50%}}
 @media(prefers-reduced-motion:reduce){.kl-opening{display:none!important}.kl-opening *{animation:none!important}}
+.kl-load-meter{width:min(78vw,255px);display:grid;gap:.45rem;margin:.8rem auto 0;justify-items:center}
+.kl-load-meter progress{width:100%;height:7px;border:0;border-radius:999px;overflow:hidden;background:#d1e3dd;color:#2c7567;accent-color:#2c7567}
+.kl-load-meter progress::-webkit-progress-bar{background:#d1e3dd;border-radius:999px}
+.kl-load-meter progress::-webkit-progress-value{background:#2c7567;border-radius:999px}
+.kl-load-number{font-size:.88rem;font-variant-numeric:tabular-nums;font-weight:750;letter-spacing:.04em;color:#315c59}
+.kl-opening.kl-opening-out{animation:kl-opening-out .25s ease-in both}
+@keyframes kl-opening-out{to{opacity:0;transform:scale(1.01)}}
