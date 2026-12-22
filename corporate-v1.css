@@ -58,3 +58,22 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .hero-home h1{font-size:clamp(1.95rem,4.1vw,3.1rem);text-wrap:unset}
 @media(max-width:700px){.hero-home h1{font-size:clamp(1.65rem,7.1vw,2.15rem);letter-spacing:-.035em}}
 @media(max-width:340px){.hero-home h1{font-size:1.65rem}}
+/* Native mobile disclosure menu; no script required. */
+.mobile-menu{display:none}
+.site-header,.top{position:sticky;top:0;z-index:20}
+@media(max-width:760px){
+ .site-header .header-inner{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding-block:10px}
+ .site-header nav.desktop-nav{display:none}
+ .mobile-menu{display:block;min-width:0}
+ .mobile-menu summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:6px 12px;border:1px solid #b7d3c5;border-radius:14px;background:#fff;color:#285d53;font-weight:750;cursor:pointer;list-style:none;white-space:nowrap}
+ .mobile-menu summary::-webkit-details-marker{display:none}
+ .mobile-menu summary:focus-visible{outline:3px solid #b36b13;outline-offset:3px}
+ .site-header .mobile-menu nav{display:grid;grid-template-columns:minmax(0,1fr);position:absolute;top:calc(100% + 4px);right:0;width:min(310px,calc(100vw - 28px));max-height:calc(90vh - 75px);overflow:auto;gap:3px;padding:9px;background:#fff;border:1px solid #c8ddd2;border-radius:18px;box-shadow:0 18px 36px #163b3022;z-index:24}
+ .site-header .mobile-menu:not([open]) nav{display:none}
+ .site-header .mobile-menu nav a,.site-header .mobile-menu nav a[aria-current]{display:flex;justify-content:flex-start;min-height:44px;line-height:1.4;white-space:normal;padding:10px 12px;font-size:.95rem;border-radius:10px}
+ .site-header .mobile-menu nav a:hover,.site-header .mobile-menu nav a:focus-visible{background:#ecf5ef}
+ .site-header .mobile-menu[open] summary{background:#e9f4ed}
+ .brand{font-size:1.06rem;gap:8px;min-width:0}.brand img{width:33px;height:33px}
+ .section h2,.pagehead h1{line-height:1.4;overflow-wrap:break-word}
+}
+@media(max-width:360px){.mobile-menu summary{padding-inline:9px;font-size:.85rem}.brand{font-size:1rem}}
