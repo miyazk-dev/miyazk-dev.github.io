@@ -53,3 +53,8 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px}
  .site-header nav a,.site-header nav a[aria-current]{justify-content:center;min-height:44px;font-size:.87rem;padding:5px 8px}
  .site-header nav a[aria-current]{border-radius:12px}
 }
+
+/* Keep the whole Japanese headline together at common viewport widths. */
+.hero-home h1{font-size:clamp(1.95rem,4.1vw,3.1rem);text-wrap:unset}
+@media(max-width:700px){.hero-home h1{font-size:clamp(1.65rem,7.1vw,2.15rem);letter-spacing:-.035em}}
+@media(max-width:340px){.hero-home h1{font-size:1.65rem}}
